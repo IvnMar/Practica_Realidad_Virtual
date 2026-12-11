@@ -8,21 +8,6 @@ Proyecto de Unity 6 (6000.6.6f1, URP) con una casa recorrible, un personaje cont
 2. Abre la escena `Assets/Scenes/Casa.unity`.
 3. Dale **Play**.
 
-Si la escena no existe o quieres regenerarla, usa el menú **Practica VR → Construir escena de la casa**.
-
-## Controles
-
-| Tecla | Acción |
-|---|---|
-| WASD / flechas | Moverse |
-| Shift | Correr |
-| Espacio | Saltar |
-| Mouse | Mirar |
-| E | Interactuar (puerta, luces, radio) |
-| V | Primera / tercera persona |
-| N | Día / noche |
-| Esc | Soltar el mouse (clic para volver) |
-| H | Mostrar u ocultar la ayuda |
 
 ## Contenido
 
