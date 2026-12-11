@@ -1,0 +1,27 @@
+# Carpetas que Unity regenera solo
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/_cache_viejo/
+
+# Archivos del IDE
+.vscode/
+.vs/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.pidb
+*.booproj
+*.unityproj
+
+# Otros
+*.apk
+*.aab
+crashlytics-build.properties
+.DS_Store
